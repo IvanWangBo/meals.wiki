@@ -104,7 +104,7 @@ request |```{"company_id": 1, "month": 1}```| month 可为空，默认当前月�
 response |```[{"restaurant_id": 1, "restaurant_name": "XXX", "total_rmb": 20000}, ...]```|
 need permission| 2, 3 |
 
-# 商家日订单信息
+### 商家日订单信息
 key | value | 备注
 ---|---|---
 url | api/company/order/details/ |
