@@ -26,7 +26,7 @@ key | value | 备注
 ---|---|---
 url | api/user/reset/|
 method | post|
-request |```{"password": "123456", "new_password": "abcdefg"}```|
+request |```{"user_id": 1, "password": "123456", "new_password": "abcdefg"}```|
 response |```{}```|
 need permission| 0,1,2,3 |
 
@@ -73,7 +73,7 @@ key | value | 备注
 ---|---|---
 url | api/company/admin/reset/ |
 method | post |
-request |```{"password": "123456"}```|
+request |```{"user_id": 1, "password": "123456"}```|
 response |```{"user_id": 1, "password": "123456"}```|
 need permission| 3 |
 
@@ -241,7 +241,7 @@ key | value | 备注
 ---|---|---
 url | api/user/meals/order/ |
 method | post |
-request |```{"order_list": "[{'dish_id': 1, 'count': 1}, ...]"}```|
+request |```{"user_id": 1, "order_list": "[{'dish_id': 1, 'count': 1}, ...]"}```|
 response |```{"user_id": 1, "order_id": 1, "order_list": "[{'dish_id': 1, 'count': 1}, ...]", "order_total_price": 99.99}```|
 need permission| 0,1,2,3  |
 
@@ -250,7 +250,7 @@ key | value | 备注
 ---|---|---
 url | api/user/meals/cancel/ |
 method | post |
-request |```{"order_id": 1}```|
+request |```{"user_id": 1, "order_id": 1}```|
 response |```{}```|
 need permission| 0,1,2,3 |
 
@@ -260,8 +260,8 @@ key | value | 备注
 ---|---|---
 url | api/user/meals/list/ |
 method | get |
-request |```{"month": 1}```| month 若为空则默认当前月份
-response |```{"order_id": 1, "order_list": [{"dish_id": 1, "dish_name": "xxxx", "count": 20, "state": 1, "total_price": 200, "create_time": "2018-01-01"}, ...], "order_price": 200}```| state, -1:canceled, 0:created, 1:accepted, 2:sending, 3:finished, 4:settled
+request |```{"user_id": 1, "month": 1}```| month 若为空则默认当前月份
+response |```[{"order_id": 1, "order_list": [{"dish_id": 1, "dish_name": "xxxx", "count": 20, "state": 1, "total_price": 200, "create_time": "2018-01-01"}, ...], "order_price": 200}, ...]```| state, -1:canceled, 0:created, 1:accepted, 2:sending, 3:finished, 4:settled
 need permission| 0,1,2,3 |
 
 
