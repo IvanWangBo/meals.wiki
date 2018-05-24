@@ -223,7 +223,7 @@ key | value | 备注
 ---|---|---
 url | api/restaurant/list/ |
 method | get |
-request |```{}```|
+request |```{}```|如果传 is_order=1 则只返回该员工公司支持的餐厅
 response |```[{"restaurant_id": 1, "restaurant_name": "红红火火餐厅", "phone_number": "123456", "address": "海淀区XXXX"}, ...]```|
 need permission| 0,1,2,3  |
 
@@ -235,6 +235,25 @@ method | post |
 request |```{"restaurant_id": 1}```|
 response |```{}```|
 need permission| 3 |
+
+### 查询公司餐厅关系
+key | value | 备注
+---|---|---
+url | api/restaurant/relation/ |
+method | get |
+request |```{"restaurant_id": 1}```|
+response |```{"is_enabled": 1}```|
+need permission| 2 |
+
+### 修改公司餐厅关系
+key | value | 备注
+---|---|---
+url | api/restaurant/relation/ |
+method | post |
+request |```{"restaurant_id": 1, "is_enabled": 1}```|
+response |```{}```|
+need permission| 2 |
+
 
 ### 订餐
 key | value | 备注
@@ -260,7 +279,7 @@ key | value | 备注
 ---|---|---
 url | api/user/meals/list/ |
 method | get |
-request |```{"user_id": 1, "month": 1}```| month 若为空则默认当前月份
+request |```{"user_id": 1, "month": 1, "year": 2018}```| month 若为空则默认当前月份
 response |```[{"order_id": 1, "order_list": [{"dish_id": 1, "dish_name": "xxxx", "count": 20, "state": 1, "total_price": 200, "create_time": "2018-01-01"}, ...], "order_price": 200}, ...]```| state, -1:canceled, 0:created, 1:accepted, 2:sending, 3:finished, 4:settled
 need permission| 0,1,2,3 |
 
