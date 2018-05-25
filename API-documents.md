@@ -95,7 +95,7 @@ request |```{"company_id": 1}```|
 response |```[{"department_id": 1, "department_name": "研发部"}, ...]```|
 need permission| 2, 3 |
 
-### 所有商家商家总订单信息
+### 公司所有餐厅总订单信息
 key | value | 备注
 ---|---|---
 url | api/company/order/summary/ |
@@ -253,6 +253,15 @@ method | post |
 request |```{"restaurant_id": 1, "is_enabled": 1}```|
 response |```{}```|
 need permission| 2 |
+
+### 管理员查看所有餐厅总订单信息
+key | value | 备注
+---|---|---
+url | api/restaurant/orders/summary/ |
+method | get |
+request |```{"year": 2018, "month": 1}```| month 可为空，默认当前月份
+response |```[{"restaurant_id": 1, "restaurant_name": "XXX", "total_rmb": 20000}, ...]```|
+need permission| 2, 3 |
 
 
 ### 订餐
