@@ -104,13 +104,13 @@ request |```{"year": 2018, "month": 1}```| month 可为空，默认当前月份
 response |```[{"restaurant_id": 1, "restaurant_name": "XXX", "total_rmb": 20000}, ...]```|
 need permission| 2, 3 |
 
-# 商家日订单信息
+### 商家日订单信息
 key | value | 备注
 ---|---|---
 url | api/company/order/details/ |
 method | get |
-request |```{"company_id": 1, "month": 1, "restaurant_id": 1}```| month 可为空，默认当前月份
-response |```[{"create_date": "2018-05-01", "order_list": [{"dish_id": 1, "count": 2, "total_price": 200, "dish_name": "XXX"}, ...], "order_price": 200}, ...]```|
+request |```{"year": 2018, "month": 1, "restaurant_id": 1}```| month 可为空，默认当前月份
+response |```{"total_rmb": 200, "order_list": [{"create_date": "2018-05-01", "dish_id": 1, "count": 2, "total_price": 200, "dish_name": "XXX"}, ...]}```|
 need permission| 2, 3 |
 
 
