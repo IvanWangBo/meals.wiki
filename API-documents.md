@@ -280,7 +280,7 @@ key | value | 备注
 url | api/user/meals/list/ |
 method | get |
 request |```{"user_id": 1, "month": 1, "year": 2018}```| month 若为空则默认当前月份
-response |```[{"order_id": 1, "order_list": [{"dish_id": 1, "dish_name": "xxxx", "count": 20, "state": 1, "total_price": 200, "create_time": "2018-01-01", "time_range": 1}, ...], "order_price": 200}, ...]```| state, -1:canceled, 0:created, 1:accepted, 2:sending, 3:finished, 4:settled
+response |```[{"order_id": 1, "order_list": [{"dish_id": 1, "dish_name": "xxxx", "count": 20, "state": 1, "total_price": 200, "create_time": "2018-01-01", "time_range_name": "早餐"}, ...], "order_price": 200}, ...]```| state, -1:canceled, 0:created, 1:accepted, 2:sending, 3:finished, 4:settled
 need permission| 0,1,2,3 |
 
 
