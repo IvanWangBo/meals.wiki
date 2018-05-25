@@ -100,7 +100,7 @@ key | value | 备注
 ---|---|---
 url | api/company/order/summary/ |
 method | get |
-request |```{"company_id": 1, "month": 1}```| month 可为空，默认当前月份
+request |```{"year": 2018, "month": 1}```| month 可为空，默认当前月份
 response |```[{"restaurant_id": 1, "restaurant_name": "XXX", "total_rmb": 20000}, ...]```|
 need permission| 2, 3 |
 
