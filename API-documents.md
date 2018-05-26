@@ -306,5 +306,5 @@ key | value | 备注
 url | api/company/orders/list/ |
 method | get |
 request |```{"company_id": 1, "day": 10, "month": 5, "year": 2018}```|
-response |```[{"order_id": 1, "status_name": "创建", "status": 0, "dish_id": 1, "dish_name": "xxx", "dish_count": 1, "total_price": 10, "restaurant_id": 1, "restaurant_name": "xxx", "time_range": 1, "time_range_name": "早餐"}, ...]```|
+response |```{"order_list": [{"order_id": 1, "status_name": "创建", "status": 0, "dish_id": 1, "dish_name": "xxx", "dish_count": 1, "total_price": 10, "restaurant_id": 1, "restaurant_name": "xxx", "time_range": 1, "time_range_name": "早餐"}, ...], "total_rmb": 20}```|
 need permission| 3 |
