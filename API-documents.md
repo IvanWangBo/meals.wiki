@@ -263,6 +263,14 @@ request |```{"year": 2018, "month": 1}```| month 可为空，默认当前月份
 response |```[{"restaurant_id": 1, "restaurant_name": "XXX", "total_rmb": 20000}, ...]```|
 need permission| 2, 3 |
 
+### 管理员查看所有公司总订单信息
+key | value | 备注
+---|---|---
+url | api/company/orders/summary/ |
+method | get |
+request |```{"year": 2018, "month": 1}```| month 可为空，默认当前月份
+response |```[{"company_id": 1, "company_name": "XXX", "total_rmb": 20000}, ...]```|
+need permission| 2, 3 |
 
 ### 订餐
 key | value | 备注
