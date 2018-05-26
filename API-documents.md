@@ -300,4 +300,11 @@ request |```{"user_id": 1, "month": 1, "year": 2018}```| month 若为空则默�
 response |```[{"order_id": 1, "order_list": [{"dish_id": 1, "dish_name": "xxxx", "count": 20, "total_price": 200}, ...], "create_time": "2018-01-01", "time_range_name": "早餐", "order_price": 200, "status": 1}, ...]```| state, -1:canceled, 0:created, 1:accepted, 2:sending, 3:finished, 4:settled
 need permission| 0,1,2,3 |
 
-
+### 管理员查看某公司某日订单
+key | value | 备注
+---|---|---
+url | api/company/orders/list/ |
+method | get |
+request |```{"company_id": 1, "day": 10, "month": 5, "year": 2018}```|
+response |```[{"order_id": 1, "status_name": "创建", "status": 0, "dish_id": 1, "dish_name": "xxx", "dish_count": 1, "total_price": 10, "restaurant_id": 1, "restaurant_name": "xxx", "time_range": 1, "time_range_name": "早餐"}, ...]```|
+need permission| 3 |
